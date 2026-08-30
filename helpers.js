@@ -1,0 +1,3 @@
+export const card=(title,body)=>`<section class="glass module-card"><div class="module-head"><h2>${title}</h2><button class="ghost">See all</button></div>${body}</section>`;
+export const avatar=(name='B1')=>`<div class="avatar">${name.split(' ').map(x=>x[0]).join('').slice(0,2)}</div>`;
+export const tile=(icon,label,sub='Open module')=>`<button class="feature-tile"><span>${icon}</span><b>${label}</b><small>${sub}</small></button>`;

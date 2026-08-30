@@ -1,0 +1,1 @@
+export const modal=(content)=>`<div class="modal">${content}</div>`;

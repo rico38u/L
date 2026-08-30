@@ -1,0 +1,1 @@
+export const badge=(text)=>`<span class="badge">${text}</span>`;

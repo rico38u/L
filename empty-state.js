@@ -1,0 +1,1 @@
+export const emptyState=(title)=>`<div class="empty"><h2>${title}</h2><p>Nothing here yet.</p></div>`;

@@ -1,0 +1,1 @@
+export function toast(message){const root=document.querySelector('#toast-root');const t=document.createElement('div');t.className='toast';t.textContent=message;root.appendChild(t);requestAnimationFrame(()=>t.classList.add('show'));setTimeout(()=>{t.classList.remove('show');setTimeout(()=>t.remove(),300)},2200)}

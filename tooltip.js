@@ -1,0 +1,1 @@
+export const tooltip=(text)=>`<span class="tooltip">${text}</span>`;

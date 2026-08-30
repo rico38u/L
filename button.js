@@ -1,0 +1,1 @@
+export const button=(label,cls='primary')=>`<button class="${cls}">${label}</button>`;

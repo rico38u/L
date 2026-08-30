@@ -1,0 +1,1 @@
+export const dropdown=(items)=>`<div class="dropdown">${items.map(x=>`<button>${x}</button>`).join('')}</div>`;

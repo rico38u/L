@@ -1,0 +1,1 @@
+export const avatar=(text='B1')=>`<span class="avatar">${text}</span>`;

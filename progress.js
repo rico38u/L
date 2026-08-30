@@ -1,0 +1,1 @@
+export const progress=(n)=>`<div class="progress"><i style="width:${n}%"></i></div>`;

@@ -1,0 +1,1 @@
+export const tabs=(items)=>`<div class="tabs">${items.map(x=>`<button>${x}</button>`).join('')}</div>`;
