@@ -1,0 +1,1 @@
+export const router={go:(hash)=>location.hash=hash,current:()=>location.hash.replace('#/','')||'home'};

@@ -1,0 +1,1 @@
+export const trending=['Black 1 Launch','Future Tech','Gaming Future','Digital Creators','Midnight Sessions'];

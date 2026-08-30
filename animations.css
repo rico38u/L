@@ -1,0 +1,1 @@
+@keyframes float{50%{transform:translateY(-16px)}}@keyframes glow{50%{filter:brightness(1.35)}}@keyframes slide{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}.page-root>*{animation:slide .45s ease}.hero-one,.hero-orbit,.hero-game{animation:float 5s ease-in-out infinite}.toast{animation:slide .3s ease}

@@ -1,0 +1,1 @@
+export const search=(items,q)=>items.filter(x=>JSON.stringify(x).toLowerCase().includes(q.toLowerCase()));

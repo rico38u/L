@@ -1,0 +1,1 @@
+export const theme={set:n=>document.documentElement.dataset.theme=n};

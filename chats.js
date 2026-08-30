@@ -1,0 +1,2 @@
+export const chats=[
+['Emma Johnson','Typing...','12:40'],['Game Squad','Let’s play tonight!','Now'],['Alex Parker','See you soon','12:30'],['Black 1 Support','How can we help?','12:20'],['Olivia Davis','Photo','12:05'],['Noah Brown','Perfect!','11:50']];

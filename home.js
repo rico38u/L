@@ -1,0 +1,13 @@
+import { posts } from '../data/posts.js'; import { trending } from '../data/trending.js'; import { tracks } from '../data/tracks.js'; import { card,avatar,tile } from '../components/ui/helpers.js';
+export function homePage(root){
+root.innerHTML=`<div class="dashboard-grid"><div class="content-column">
+${card('Stories',`<div class="stories">${['You','Luna','Nova','Mia','Kai','Zero','Raven'].map((x,i)=>`<button class="story"><div>${i?'✦':'+'}</div><span>${x}</span></button>`).join('')}</div>`)}
+<section class="glass composer">${avatar('John Black')}<input id="new-post" placeholder="What’s happening in your world?"><button id="publish" class="primary">Post</button></section>
+<div class="chip-row">${['All','For You','Following','Gaming','Music','Tech','Fashion','Sports'].map((x,i)=>`<button class="chip ${i?'':'active'}">${x}</button>`).join('')}</div>
+<div id="feed">${posts.map((p,i)=>`<article class="glass post-card"><div class="post-top">${avatar(p.name)}<div><b>${p.name}</b><small>✦ ${p.time}</small></div><button class="ghost more">•••</button></div><p>${p.text}</p>${i===0?'<div class="post-visual"><div class="diamond"></div><span>BLACK 1</span></div>':''}<div class="post-actions"><button>♡ ${p.likes}</button><button>◌ ${p.comments}</button><button>↗ Share</button><button>⌑ Save</button></div></article>`).join('')}</div></div>
+<div class="side-column">${card('Quick Access',`<div class="feature-grid">${tile('◎','Social')}${tile('▶','Video')}${tile('◈','Shorts')}${tile('♫','Music')}${tile('⌁','Games')}${tile('▣','Market')}${tile('✉','Messages')}${tile('✦','Creators')}</div>`)}
+${card('Trending Now',`<ol class="trending">${trending.map((x,i)=>`<li><span>${i+1}</span><div><b>${x}</b><small>${125-i*12}K posts</small></div><em>↗</em></li>`).join('')}</ol>`)}
+${card('Music For You',`<div class="music-list">${tracks.slice(0,3).map((x,i)=>`<button class="track"><span class="cover">${i+1}</span><div><b>${x}</b><small>Black 1 Studio</small></div><em>▶</em></button>`).join('')}</div>`)}</div></div>`;
+root.querySelector('#publish').onclick=()=>{const i=root.querySelector('#new-post');if(!i.value.trim())return window.Black1.toast('Write something first.');posts.unshift({name:'John Black',time:'now',text:i.value,likes:0,comments:0});homePage(root);window.Black1.toast('Post published ✦')};
+root.querySelectorAll('.feature-tile,.story,.track,.chip,.post-actions button').forEach(b=>b.onclick=()=>window.Black1.toast(`${b.innerText.trim()} selected`));
+}

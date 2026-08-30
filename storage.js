@@ -1,0 +1,1 @@
+export const storage={get:(k,f=null)=>JSON.parse(localStorage.getItem(k)||'null')??f,set:(k,v)=>localStorage.setItem(k,JSON.stringify(v)),remove:k=>localStorage.removeItem(k)};

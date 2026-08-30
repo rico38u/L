@@ -1,0 +1,1 @@
+export const api={delay:(data,ms=250)=>new Promise(r=>setTimeout(()=>r(data),ms))};
